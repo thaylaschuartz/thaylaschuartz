@@ -1,4 +1,4 @@
-### Olá, eu sou a [Seu Nome]! 👋
+### Olá, eu sou a Thayla! 👋
 
 💻 **Técnica em Desenvolvimento de Sistemas** | 🤖 **Integrante de Robótica Escolar**
 
