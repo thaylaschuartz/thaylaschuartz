@@ -1,38 +1,42 @@
-### Olá, eu sou a Thayla! 👋
+# Oi, eu sou a Thayla! 👋
 
-💻 **Técnica em Desenvolvimento de Sistemas** | 🤖 **Integrante de Robótica Escolar**
+Estudante do curso técnico de **Desenvolvimento de Sistemas** e aluna de **Robótica Escolar** na **Credobots**. Estou começando minha jornada na tecnologia e aprendendo um pouco mais a cada projeto.
 
-Apaixonada por unir software e hardware para criar soluções completas — desde aplicações web até sistemas embarcados e automação.
+## 🎨 Um pouco sobre mim
+
+- 💻 Curso Técnico em Desenvolvimento de Sistemas
+- 🤖 Aluna de Robótica Escolar (Credobots)
+- 🎨 Gosto de artes digitais e de arte em geral
+- 🌱 Sempre aprendendo coisa nova
+
+## 🛠️ Tecnologias
+
+### Linguagens
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+
+### Bancos de dados
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+## 🚀 O que estou fazendo agora
+
+- Projetos de estudo
+- Atividades do curso técnico
+- Projetos e desafios de robótica
+
+## 📫 Contato
+
+- 📧 E-mail: [thaylaschuartz@gmail.com](mailto:thaylaschuartz@gmail.com)
+- 💼 LinkedIn: *em breve*
+- 🌐 Portfólio: *em breve*
 
 ---
 
-### 🚀 Sobre mim & Especialidades
-
-- 🎓 **Formação Técnica:** Formada como **Técnica em Desenvolvimento de Sistemas**, com base prática em disciplinas como:
-  - Programação de Aplicativos
-  - Banco de Dados
-  - Internet das Coisas (IoT)
-  - Eletrônica Aplicada e Lógica de Programação
-- 🤖 **Robótica Escolar:** Participante ativa de projetos de robótica, aplicando programação embarcada, sensores, atuadores e resolução de desafios em equipe.
-- ⚡ **Foco:** Desenvolvimento de aplicações, integração entre sistemas e prototipagem eletrônica.
-
----
-
-### 🛠️ Tecnologias e Linguagens
-
-<div style="display: inline_block">
-  <img align="center" alt="C" height="35" width="45" src="https://githubusercontent.com">
-  <img align="center" alt="C++" height="35" width="45" src="https://githubusercontent.com">
-  <img align="center" alt="C#" height="35" width="45" src="https://githubusercontent.com">
-  <img align="center" alt="HTML5" height="35" width="45" src="https://githubusercontent.com">
-  <img align="center" alt="CSS3" height="35" width="45" src="https://githubusercontent.com">
-  <img align="center" alt="JavaScript" height="35" width="45" src="https://githubusercontent.com">
-  <img align="center" alt="Node.js" height="35" width="45" src="https://githubusercontent.com">
-</div>
-
----
-
-
-### 📫 Contato
-
-[![Gmail](https://shields.io)](thaylaschuartz@gmail.com)
+✨ *Este perfil está em construção, assim como eu!*
