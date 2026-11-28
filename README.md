@@ -1,4 +1,10 @@
-# Oi, eu sou a Thayla! 👋
+<div align="center">
+
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=A78BFA&height=100&section=header)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Oi,+eu+sou+a+Thayla!;Estudante+de+Desenvolvimento+de+Sistemas;Aluna+de+Rob%C3%B3tica+Escolar;Apaixonada+por+arte+digital)](https://github.com)
+
+</div>
 
 Estudante do curso técnico de **Desenvolvimento de Sistemas** e aluna de **Robótica Escolar** na **Credobots**. Estou começando minha jornada na tecnologia e aprendendo um pouco mais a cada projeto.
 
